@@ -31,6 +31,7 @@ flowchart LR
 | **[BVGEC Clean Energy Dashboard](https://github.com/Ujjwol719/bvgec-dashboard)** | Streamlit dashboard and ML project for Bow Valley Green Energy Cooperative: monthly solar generation, CO₂ saved vs Alberta's grid, forecasts, XAI, and a RAG chatbot. [Live app](https://bvgec-dashboard-u5muesduaquljpytyhpmmu.streamlit.app/) | Python · Streamlit · scikit-learn · Plotly · RAG |
 | **LEGO Piece Detection** | Detects and counts LEGO pieces in images, with training, evaluation, failure analysis, and inference from saved weights | Python · YOLO · Faster R-CNN · Jupyter |
 | **[BookBazaar](https://github.com/Ujjwol719/bookbazaar)** | Multi-vendor book marketplace where only verified buyers who have received their books can leave reviews | TypeScript |
+| **[Alberta In-Demand Occupations Pipeline](https://github.com/Ujjwol719/alberta-in-demand-occupations)** | Data pipeline and dashboard tracking Alberta's in-demand occupations from STEF open data — database analysts in notable shortage, data scientists in mild shortage | Python · SQL · pandas · Streamlit |
 | **Machine Learning Pipeline** | End-to-end pipeline project with a team demo and presentation | Python · scikit-learn · pandas |
 | **Explainable AI Study** | Compares SHAP and LIME and explains trust in a credit-card fraud detection scenario | SHAP · LIME · XAI |
 
