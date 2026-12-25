@@ -1,27 +1,70 @@
-# 💫 About Me:
-I’m a passionate Data Analyst and Machine Learning Developer with a strong foundation in Data Science and a growing interest in Data Engineering. I began my journey in backend development and have evolved into someone who can build end-to-end solutions—from transforming raw data into meaningful insights to deploying scalable machine learning models in production.<br><br>With hands-on experience in Python, SQL, Power BI, and web scraping, I enjoy working with complex datasets—extracting, cleaning, analyzing, and visualizing them to support smarter, data-driven decisions.
+# Hi, I'm Youju
 
+**Machine Learning Analyst | Data Analyst**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/ujjwol-parajuli-3b9219317) 
+Based in Edmonton, Canada. I build practical machine-learning projects, explain what the model is doing, and turn results into clear decisions.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Coughyyee&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Coughyyee&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Coughyyee&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## About
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Coughyyee&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I completed my Machine Learning Analyst Diploma at NorQuest College in December 2026. My work focuses on applied machine learning, computer vision, data analysis, and explainable AI.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Most of my projects follow this shape:
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Coughyyee&limit=5&theme=dark&combine_all_yearly_contributions=true)
+```mermaid
+flowchart LR
+    A["Real data<br/>images, tables, user input"] --> B["Clean and explore<br/>Python, pandas"]
+    B --> C["Build a model<br/>scikit-learn, YOLO"]
+    C --> D["Evaluate honestly<br/>precision, recall, mAP"]
+    D --> E["Explain the result<br/>SHAP, LIME, failure analysis"]
+    E --> F["Share it clearly<br/>notebook, demo, dashboard"]
+```
 
----
-[![](https://visitcount.itsvg.in/api?id=Coughyyee&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Applied ML** — models built for a clear problem, not only for a notebook score
+- **Computer vision** — object detection and segmentation with YOLO and Faster R-CNN
+- **Explainable AI** — SHAP and LIME, global and local explanations, and trust in real decisions
+- **Honest evaluation** — precision, recall, mAP, failure cases, and what I would improve next
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured Work
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[BVGEC Clean Energy Dashboard](https://github.com/Ujjwol719/bvgec-dashboard)** | Streamlit dashboard and ML project for Bow Valley Green Energy Cooperative: monthly solar generation, CO₂ saved vs Alberta's grid, forecasts, XAI, and a RAG chatbot. [Live app](https://bvgec-dashboard-u5muesduaquljpytyhpmmu.streamlit.app/) | Python · Streamlit · scikit-learn · Plotly · RAG |
+| **LEGO Piece Detection** | Detects and counts LEGO pieces in images, with training, evaluation, failure analysis, and inference from saved weights | Python · YOLO · Faster R-CNN · Jupyter |
+| **[BookBazaar](https://github.com/Ujjwol719/bookbazaar)** | Multi-vendor book marketplace where only verified buyers who have received their books can leave reviews | TypeScript |
+| **Machine Learning Pipeline** | End-to-end pipeline project with a team demo and presentation | Python · scikit-learn · pandas |
+| **Explainable AI Study** | Compares SHAP and LIME and explains trust in a credit-card fraud detection scenario | SHAP · LIME · XAI |
+
+### BVGEC Clean Energy Dashboard — under the hood
+
+1. **Data** — monthly solar generation for 4 community sites, cleaned with weather and Alberta price data into 160 site-months. Real client data stays private; the public app uses approved or synthetic sample data.
+2. **Dashboard** — Streamlit pages for production, affordability, CO₂ saved, forecasts, and plain-language explanations of what drives predictions.
+3. **Machine learning** — baseline compared with Ridge, Random Forest, XGBoost, and SARIMA. The tuned Ridge model was 46.8% better than the baseline when real sunlight was known.
+4. **Ask the Data** — a RAG chatbot that answers from uploaded data, with all maths done in code and the facts it used shown to the user.
+5. **Impact** — the dashboard shows clean energy made and CO₂ saved compared with Alberta's grid, supporting UN SDG 7.
+
+## Stack
+
+| Area | Tools |
+| --- | --- |
+| **Core** | Python · Machine Learning · Streamlit |
+| **ML & Data** | scikit-learn · pandas · NumPy · YOLO / Ultralytics · Plotly |
+| **Languages** | Python · SQL · TypeScript |
+| **Explainability** | SHAP · LIME |
+| **Tools** | Jupyter · Google Colab · Git · GitHub |
+| **Learning next** | Power BI · Excel dashboards · model deployment |
+
+## Education
+
+**Machine Learning Analyst Diploma** — NorQuest College, Edmonton  
+September 2024 – December 2026
+
+## Currently
+
+- Looking for junior data analyst / machine learning roles in Edmonton
+- Building portfolio projects that show clean data work, honest evaluation, and clear communication
+
+## Contact
+
+- GitHub: [Ujjwol719](https://github.com/Ujjwol719)
+- LinkedIn: [Ujjwol Parajuli](https://www.linkedin.com/in/ujjwol-parajuli-3b9219317/)
+- Email: ujjwolparajuli842@gmail.com
