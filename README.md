@@ -1,4 +1,4 @@
-# Hi, I'm Youju
+# Hi, I'm Ujjwol Parajuli
 
 **Machine Learning Analyst | Data Analyst**
 
